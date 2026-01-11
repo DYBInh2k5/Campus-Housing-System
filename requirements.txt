@@ -1,0 +1,22 @@
+# Campus Housing System - Dependencies
+
+# Core Python packages (usually included with Python)
+# tkinter - GUI framework (built-in with Python)
+
+# Optional dependencies for web version
+flask>=2.0.0
+pillow>=8.0.0
+
+# Development and testing
+pytest>=6.0.0
+pytest-cov>=2.0.0
+
+# Code quality
+black>=21.0.0
+flake8>=3.8.0
+
+# Documentation
+sphinx>=4.0.0
+
+# Note: This project is designed to work with Python standard library
+# Most dependencies are optional and only needed for specific features
